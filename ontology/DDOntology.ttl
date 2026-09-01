@@ -14,10 +14,10 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @base <https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#> .
 
-<https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#> rdf:type owl:Ontology ;
-                                                                                            rdfs:comment "This ontology was created for the exam of Information Science and Cultural Heritage." ,
-                                                                                                         "created by: Alessandro Rocchi" ;
-                                                                                            rdfs:label "Dylan Dog Ontology"@en .
+<https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology.ttl#> rdf:type owl:Ontology ;
+                                                                                                rdfs:comment "This ontology was created for the exam of Information Science and Cultural Heritage." ,
+                                                                                                             "created by: Alessandro Rocchi" ;
+                                                                                                rdfs:label "Dylan Dog Ontology"@en .
 
 #################################################################
 #    Datatypes
@@ -33,7 +33,7 @@ xsd:date rdf:type rdfs:Datatype .
 
 ###  http://comicmeta.org/cbo/artist
 cbo:artist rdf:type owl:ObjectProperty ;
-           rdfs:domain dd:Albo ;
+           rdfs:domain :Albo ;
            rdfs:range crm:E21_Person ;
            rdfs:isDefinedBy cbo: .
 
@@ -47,7 +47,7 @@ cbo:character rdf:type owl:ObjectProperty ;
 
 ###  http://comicmeta.org/cbo/coverArtist
 cbo:coverArtist rdf:type owl:ObjectProperty ;
-                rdfs:domain dd:Albo ;
+                rdfs:domain :Albo ;
                 rdfs:range crm:E21_Person ;
                 rdfs:isDefinedBy cbo: .
 
@@ -61,7 +61,7 @@ cbo:creator rdf:type owl:ObjectProperty ;
 
 ###  http://comicmeta.org/cbo/writer
 cbo:writer rdf:type owl:ObjectProperty ;
-           rdfs:domain dd:Albo ;
+           rdfs:domain :Albo ;
            rdfs:range crm:E21_Person ;
            rdfs:isDefinedBy cbo: .
 
@@ -125,7 +125,7 @@ dcterms:creator rdf:type owl:ObjectProperty ;
 ###  http://purl.org/dc/terms/hasPart
 dcterms:hasPart rdf:type owl:ObjectProperty ;
                 rdfs:domain cbo:Series ;
-                rdfs:range dd:Albo ;
+                rdfs:range :Albo ;
                 rdfs:isDefinedBy dcterms: .
 
 
@@ -138,7 +138,7 @@ dcterms:publisher rdf:type owl:ObjectProperty ;
 
 ###  http://purl.org/dc/terms/references
 dcterms:references rdf:type owl:ObjectProperty ;
-                   rdfs:domain dd:Albo ;
+                   rdfs:domain :Albo ;
                    rdfs:range schema:CreativeWork ;
                    rdfs:isDefinedBy dcterms: .
 
@@ -204,65 +204,65 @@ foaf:knows rdf:type owl:ObjectProperty ;
            rdfs:isDefinedBy foaf: .
 
 
-###  https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#appearanceInspiredBy
-dd:appearanceInspiredBy rdf:type owl:ObjectProperty ;
-                        rdfs:subPropertyOf dd:isInspiredBy ;
-                        rdfs:domain cbo:Character ;
-                        rdfs:range crm:E21_Person ;
-                        rdfs:comment "Specifies that the physical appearance and visual traits of a fictional character were modeled after a real person or another entity." ;
-                        rdfs:isDefinedBy <https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#> .
+###  https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology.ttl#appearanceInspiredBy
+:appearanceInspiredBy rdf:type owl:ObjectProperty ;
+                      rdfs:subPropertyOf :isInspiredBy ;
+                      rdfs:domain cbo:Character ;
+                      rdfs:range crm:E21_Person ;
+                      rdfs:comment "Specifies that the physical appearance and visual traits of a fictional character were modeled after a real person or another entity." ;
+                      rdfs:isDefinedBy dd: .
 
 
-###  https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#familyNameInspiredBy
-dd:familyNameInspiredBy rdf:type owl:ObjectProperty ;
-                        rdfs:subPropertyOf dd:isInspiredBy ;
-                        rdfs:domain cbo:Character ;
-                        rdfs:range crm:E21_Person ;
-                        rdfs:comment "Specifies that the family name (or surname) of a fictional character was chosen as a citation or tribute to the name of another person or entity." ;
-                        rdfs:isDefinedBy <https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#> .
+###  https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology.ttl#familyNameInspiredBy
+:familyNameInspiredBy rdf:type owl:ObjectProperty ;
+                      rdfs:subPropertyOf :isInspiredBy ;
+                      rdfs:domain cbo:Character ;
+                      rdfs:range crm:E21_Person ;
+                      rdfs:comment "Specifies that the family name (or surname) of a fictional character was chosen as a citation or tribute to the name of another person or entity." ;
+                      rdfs:isDefinedBy dd: .
 
 
-###  https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#givenNameInspiredBy
-dd:givenNameInspiredBy rdf:type owl:ObjectProperty ;
-                       rdfs:subPropertyOf dd:isInspiredBy ;
-                       rdfs:domain cbo:Character ;
-                       rdfs:range crm:E21_Person ;
-                       rdfs:comment "Specifies that the given name assigned to a character represents an authorial tribute or a direct derivation from another entity." ;
-                       rdfs:isDefinedBy <https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#> .
+###  https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology.ttl#givenNameInspiredBy
+:givenNameInspiredBy rdf:type owl:ObjectProperty ;
+                     rdfs:subPropertyOf :isInspiredBy ;
+                     rdfs:domain cbo:Character ;
+                     rdfs:range crm:E21_Person ;
+                     rdfs:comment "Specifies that the given name assigned to a character represents an authorial tribute or a direct derivation from another entity." ;
+                     rdfs:isDefinedBy dd: .
 
 
-###  https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#inspiredByFictional
-dd:inspiredByFictional rdf:type owl:ObjectProperty ;
-                       rdfs:subPropertyOf dd:isInspiredBy ;
-                       rdfs:domain dbo:FictionalCharacter ;
-                       rdfs:range dbo:FictionalCharacter ;
-                       rdfs:comment "Specifies that the fictional character was created inspired by another fictional character." ;
-                       rdfs:isDefinedBy <https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#> .
+###  https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology.ttl#inspiredByFictional
+:inspiredByFictional rdf:type owl:ObjectProperty ;
+                     rdfs:subPropertyOf :isInspiredBy ;
+                     rdfs:domain dbo:FictionalCharacter ;
+                     rdfs:range dbo:FictionalCharacter ;
+                     rdfs:comment "Specifies that the fictional character was created inspired by another fictional character." ;
+                     rdfs:isDefinedBy dd: .
 
 
-###  https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#isATributeTo
-dd:isATributeTo rdf:type owl:ObjectProperty ;
-                rdfs:subPropertyOf owl:topObjectProperty ;
-                rdfs:domain cbo:Character ;
-                rdfs:range crm:E21_Person ;
-                rdfs:comment "General property indicating that an entity (such as a character) was created or included in the work as a direct homage or tribute to a real person or another entity." ;
-                rdfs:isDefinedBy <https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#> .
+###  https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology.ttl#isATributeTo
+:isATributeTo rdf:type owl:ObjectProperty ;
+              rdfs:subPropertyOf owl:topObjectProperty ;
+              rdfs:domain cbo:Character ;
+              rdfs:range crm:E21_Person ;
+              rdfs:comment "General property indicating that an entity (such as a character) was created or included in the work as a direct homage or tribute to a real person or another entity." ;
+              rdfs:isDefinedBy dd: .
 
 
-###  https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#isInspiredBy
-dd:isInspiredBy rdf:type owl:ObjectProperty ;
-                rdfs:subPropertyOf <http://www.w3.org/ns/prov#wasInfluencedBy> ;
-                rdfs:comment "General property indicating a relationship of artistic, cultural, or conceptual inspiration. It is defined as a sub-property of prov:wasInfluencedBy to ensure the traceability of creative derivation." ;
-                rdfs:isDefinedBy <https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#> .
+###  https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology.ttl#isInspiredBy
+:isInspiredBy rdf:type owl:ObjectProperty ;
+              rdfs:subPropertyOf <http://www.w3.org/ns/prov#wasInfluencedBy> ;
+              rdfs:comment "General property indicating a relationship of artistic, cultural, or conceptual inspiration. It is defined as a sub-property of prov:wasInfluencedBy to ensure the traceability of creative derivation." ;
+              rdfs:isDefinedBy dd: .
 
 
-###  https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#isNameATributeTo
-dd:isNameATributeTo rdf:type owl:ObjectProperty ;
-                    rdfs:subPropertyOf dd:isATributeTo ;
-                    rdfs:domain cbo:Location ;
-                    rdfs:range crm:E21_Person ;
-                    rdfs:comment "Specifies that the name assigned to an entity (e.g., a location or a street) represents an intentional authorial homage to a famous person or character." ;
-                    rdfs:isDefinedBy <https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#> .
+###  https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology.ttl#isNameATributeTo
+:isNameATributeTo rdf:type owl:ObjectProperty ;
+                  rdfs:subPropertyOf :isATributeTo ;
+                  rdfs:domain cbo:Location ;
+                  rdfs:range crm:E21_Person ;
+                  rdfs:comment "Specifies that the name assigned to an entity (e.g., a location or a street) represents an intentional authorial homage to a famous person or character." ;
+                  rdfs:isDefinedBy dd: .
 
 
 #################################################################
@@ -271,7 +271,7 @@ dd:isNameATributeTo rdf:type owl:ObjectProperty ;
 
 ###  http://comicmeta.org/cbo/issueNumber
 cbo:issueNumber rdf:type owl:DatatypeProperty ;
-                rdfs:domain dd:Albo ;
+                rdfs:domain :Albo ;
                 rdfs:range rdfs:Literal .
 
 
@@ -370,11 +370,11 @@ foaf:Image rdf:type owl:Class ;
            rdfs:isDefinedBy foaf: .
 
 
-###  https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#Albo
-dd:Albo rdf:type owl:Class ;
-        rdfs:subClassOf cbo:Issue ;
-        rdfs:comment "Custom class representing the single issues ('albi') of the Dylan Dog comic series. It extends the cbo:Issue class from the Comic Book Ontology to capture the specific publishing features of this Italian comic domain." ;
-        rdfs:isDefinedBy <https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#> .
+###  https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology.ttl#Albo
+:Albo rdf:type owl:Class ;
+      rdfs:subClassOf cbo:Issue ;
+      rdfs:comment "Custom class representing the single issues ('albi') of the Dylan Dog comic series. It extends the cbo:Issue class from the Comic Book Ontology to capture the specific publishing features of this Italian comic domain." ;
+      rdfs:isDefinedBy dd: .
 
 
 #################################################################
