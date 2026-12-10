@@ -1,0 +1,33 @@
+[
+  {
+    "@id": "https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#isNameATributeTo",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "Specifies that the name assigned to an entity (e.g., a location or a street) represents an intentional authorial homage to a famous person or character."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://comicmeta.org/cbo/Location"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.cidoc-crm.org/cidoc-crm/E21_Person"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#isATributeTo"
+      }
+    ]
+  }
+]

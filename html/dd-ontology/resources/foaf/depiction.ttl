@@ -1,0 +1,10 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+foaf:depiction a owl:ObjectProperty ;
+    rdfs:domain crm:E21_Person ;
+    rdfs:isDefinedBy foaf: ;
+    rdfs:range foaf:Image .
+

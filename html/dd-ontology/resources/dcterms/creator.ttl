@@ -1,0 +1,11 @@
+@prefix cbo: <http://comicmeta.org/cbo/> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dcterms:creator a owl:ObjectProperty ;
+    rdfs:domain cbo:Character ;
+    rdfs:isDefinedBy dcterms: ;
+    rdfs:range crm:E21_Person .
+

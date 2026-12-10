@@ -1,0 +1,261 @@
+@prefix cbo: <http://comicmeta.org/cbo/> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dd: <https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix frbroo: <http://iflastandards.info/ns/fr/frbr/frbroo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema1: <http://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+cbo:artist a owl:ObjectProperty ;
+    rdfs:domain dd:Albo ;
+    rdfs:isDefinedBy cbo: ;
+    rdfs:range crm:E21_Person .
+
+cbo:character a owl:ObjectProperty ;
+    rdfs:domain cbo:Character ;
+    rdfs:isDefinedBy cbo: ;
+    rdfs:range cbo:Series .
+
+cbo:coverArtist a owl:ObjectProperty ;
+    rdfs:domain dd:Albo ;
+    rdfs:isDefinedBy cbo: ;
+    rdfs:range crm:E21_Person .
+
+cbo:creator a owl:ObjectProperty ;
+    rdfs:domain cbo:Series ;
+    rdfs:isDefinedBy cbo: ;
+    rdfs:range crm:E21_Person .
+
+cbo:issueNumber a owl:DatatypeProperty ;
+    rdfs:domain dd:Albo ;
+    rdfs:isDefinedBy cbo: ;
+    rdfs:range rdfs:Literal .
+
+cbo:writer a owl:ObjectProperty ;
+    rdfs:domain dd:Albo ;
+    rdfs:isDefinedBy cbo: ;
+    rdfs:range crm:E21_Person .
+
+dbo:director a owl:ObjectProperty ;
+    rdfs:domain dbo:Film ;
+    rdfs:isDefinedBy dbo: ;
+    rdfs:range crm:E21_Person .
+
+dbo:portrayer a owl:ObjectProperty ;
+    rdfs:domain dbo:FictionalCharacter ;
+    rdfs:isDefinedBy dbo: ;
+    rdfs:range crm:E21_Person .
+
+dbo:starring a owl:ObjectProperty ;
+    rdfs:domain dbo:Film ;
+    rdfs:isDefinedBy dbo: ;
+    rdfs:range crm:E21_Person .
+
+frbroo:R17_created a owl:ObjectProperty ;
+    rdfs:domain frbroo:F28_Expression_Creation ;
+    rdfs:isDefinedBy frbroo: ;
+    rdfs:range frbroo:F2_Expression .
+
+frbroo:R24_created a owl:ObjectProperty ;
+    rdfs:domain frbroo:F3_Manifestation_Product_Type ;
+    rdfs:isDefinedBy frbroo: ;
+    rdfs:range frbroo:F30_Publication_Event .
+
+frbroo:R3_is_realised_in a owl:ObjectProperty ;
+    rdfs:domain frbroo:F1_Work ;
+    rdfs:isDefinedBy frbroo: ;
+    rdfs:range frbroo:F2_Expression .
+
+frbroo:R4_embodies a owl:ObjectProperty ;
+    rdfs:domain frbroo:F3_Manifestation_Product_Type ;
+    rdfs:isDefinedBy frbroo: ;
+    rdfs:range frbroo:F2_Expression .
+
+dcterms:creator a owl:ObjectProperty ;
+    rdfs:domain cbo:Character ;
+    rdfs:isDefinedBy dcterms: ;
+    rdfs:range crm:E21_Person .
+
+dcterms:date a owl:DatatypeProperty ;
+    rdfs:domain schema1:CreativeWork ;
+    rdfs:isDefinedBy dcterms: ;
+    rdfs:range rdfs:Literal .
+
+dcterms:hasPart a owl:ObjectProperty ;
+    rdfs:domain cbo:Series ;
+    rdfs:isDefinedBy dcterms: ;
+    rdfs:range dd:Albo .
+
+dcterms:publisher a owl:ObjectProperty ;
+    rdfs:domain cbo:Series ;
+    rdfs:isDefinedBy dcterms: ;
+    rdfs:range crm:E74_Group .
+
+dcterms:references a owl:ObjectProperty ;
+    rdfs:domain dd:Albo ;
+    rdfs:isDefinedBy dcterms: ;
+    rdfs:range schema1:CreativeWork .
+
+dcterms:title a owl:DatatypeProperty ;
+    rdfs:domain schema1:CreativeWork ;
+    rdfs:isDefinedBy dcterms: ;
+    rdfs:range rdfs:Literal .
+
+schema1:character a owl:ObjectProperty ;
+    rdfs:domain dbo:FictionalCharacter ;
+    rdfs:isDefinedBy schema1: ;
+    rdfs:range schema1:CreativeWork .
+
+schema1:contentLocation a owl:ObjectProperty ;
+    rdfs:domain schema1:CreativeWork ;
+    rdfs:isDefinedBy schema1: ;
+    rdfs:range cbo:Location .
+
+schema1:creator a owl:ObjectProperty ;
+    rdfs:domain dbo:FictionalCharacter ;
+    rdfs:isDefinedBy schema1: ;
+    rdfs:range crm:E21_Person .
+
+schema1:homeLocation a owl:ObjectProperty ;
+    rdfs:domain cbo:Character ;
+    rdfs:isDefinedBy schema1: ;
+    rdfs:range cbo:Location .
+
+crm:P14_carried_out_by a owl:ObjectProperty ;
+    rdfs:domain frbroo:F28_Expression_Creation ;
+    rdfs:isDefinedBy crm: ;
+    rdfs:range crm:E21_Person .
+
+crm:P89_falls_within a owl:ObjectProperty ;
+    rdfs:domain cbo:Location ;
+    rdfs:isDefinedBy crm: ;
+    rdfs:range cbo:Location .
+
+xsd:date a rdfs:Datatype .
+
+foaf:depiction a owl:ObjectProperty ;
+    rdfs:domain crm:E21_Person ;
+    rdfs:isDefinedBy foaf: ;
+    rdfs:range foaf:Image .
+
+foaf:knows a owl:ObjectProperty ;
+    rdfs:domain cbo:Character ;
+    rdfs:isDefinedBy foaf: ;
+    rdfs:range cbo:Character .
+
+dd:appearanceInspiredBy a owl:ObjectProperty ;
+    rdfs:comment "Specifies that the physical appearance and visual traits of a fictional character were modeled after a real person or another entity." ;
+    rdfs:domain cbo:Character ;
+    rdfs:isDefinedBy dd: ;
+    rdfs:range crm:E21_Person ;
+    rdfs:subPropertyOf dd:isInspiredBy .
+
+dd:familyNameInspiredBy a owl:ObjectProperty ;
+    rdfs:comment "Specifies that the family name (or surname) of a fictional character was chosen as a citation or tribute to the name of another person or entity." ;
+    rdfs:domain cbo:Character ;
+    rdfs:isDefinedBy dd: ;
+    rdfs:range crm:E21_Person ;
+    rdfs:subPropertyOf dd:isInspiredBy .
+
+dd:givenNameInspiredBy a owl:ObjectProperty ;
+    rdfs:comment "Specifies that the given name assigned to a character represents an authorial tribute or a direct derivation from another entity." ;
+    rdfs:domain cbo:Character ;
+    rdfs:isDefinedBy dd: ;
+    rdfs:range crm:E21_Person ;
+    rdfs:subPropertyOf dd:isInspiredBy .
+
+dd:inspiredByFictional a owl:ObjectProperty ;
+    rdfs:comment "Specifies that the fictional character was created inspired by another fictional character." ;
+    rdfs:domain dbo:FictionalCharacter ;
+    rdfs:isDefinedBy dd: ;
+    rdfs:range dbo:FictionalCharacter ;
+    rdfs:subPropertyOf dd:isInspiredBy .
+
+dd:isNameATributeTo a owl:ObjectProperty ;
+    rdfs:comment "Specifies that the name assigned to an entity (e.g., a location or a street) represents an intentional authorial homage to a famous person or character." ;
+    rdfs:domain cbo:Location ;
+    rdfs:isDefinedBy dd: ;
+    rdfs:range crm:E21_Person ;
+    rdfs:subPropertyOf dd:isATributeTo .
+
+cbo:Issue a owl:Class ;
+    rdfs:isDefinedBy cbo: ;
+    rdfs:subClassOf schema1:CreativeWork .
+
+frbroo:F1_Work a owl:Class ;
+    rdfs:isDefinedBy frbroo: ;
+    rdfs:subClassOf schema1:CreativeWork .
+
+frbroo:F30_Publication_Event a owl:Class ;
+    rdfs:isDefinedBy frbroo: .
+
+crm:E74_Group a owl:Class ;
+    rdfs:isDefinedBy crm: .
+
+prov:wasInfluencedBy a owl:ObjectProperty ;
+    rdfs:isDefinedBy <https://www.w3.org/TR/prov-o/> .
+
+foaf:Image a owl:Class ;
+    rdfs:isDefinedBy foaf: .
+
+dd:isATributeTo a owl:ObjectProperty ;
+    rdfs:comment "General property indicating that an entity (such as a character) was created or included in the work as a direct homage or tribute to a real person or another entity." ;
+    rdfs:domain cbo:Character ;
+    rdfs:isDefinedBy dd: ;
+    rdfs:range crm:E21_Person ;
+    rdfs:subPropertyOf owl:topObjectProperty .
+
+dbo:Film a owl:Class ;
+    rdfs:isDefinedBy dbo: ;
+    rdfs:subClassOf schema1:CreativeWork .
+
+frbroo:F28_Expression_Creation a owl:Class ;
+    rdfs:isDefinedBy frbroo: .
+
+frbroo:F3_Manifestation_Product_Type a owl:Class ;
+    rdfs:isDefinedBy frbroo: .
+
+frbroo:F2_Expression a owl:Class ;
+    rdfs:isDefinedBy frbroo: .
+
+foaf: rdfs:label "FOAF Vocabulary" .
+
+cbo:Series a owl:Class ;
+    rdfs:isDefinedBy cbo: ;
+    rdfs:subClassOf schema1:CreativeWork .
+
+dd:isInspiredBy a owl:ObjectProperty ;
+    rdfs:comment "General property indicating a relationship of artistic, cultural, or conceptual inspiration. It is defined as a sub-property of prov:wasInfluencedBy to ensure the traceability of creative derivation." ;
+    rdfs:isDefinedBy dd: ;
+    rdfs:subPropertyOf prov:wasInfluencedBy .
+
+cbo:Location a owl:Class ;
+    rdfs:isDefinedBy cbo: .
+
+dbo:FictionalCharacter a owl:Class ;
+    rdfs:isDefinedBy dbo: .
+
+dd:Albo a owl:Class ;
+    rdfs:comment "Custom class representing the single issues ('albi') of the Dylan Dog comic series. It extends the cbo:Issue class from the Comic Book Ontology to capture the specific publishing features of this Italian comic domain." ;
+    rdfs:isDefinedBy dd: ;
+    rdfs:subClassOf cbo:Issue .
+
+dd: a owl:Ontology ;
+    rdfs:label "Dylan Dog Ontology"@en ;
+    rdfs:comment "This ontology was created for the exam of Information Science and Cultural Heritage.",
+        "created by: Alessandro Rocchi" .
+
+cbo:Character a owl:Class ;
+    rdfs:isDefinedBy cbo: .
+
+schema1:CreativeWork a owl:Class ;
+    rdfs:isDefinedBy schema1: .
+
+crm:E21_Person a owl:Class ;
+    rdfs:isDefinedBy crm: .
+

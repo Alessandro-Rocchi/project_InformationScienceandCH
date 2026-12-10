@@ -1,0 +1,6 @@
+<https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#isATributeTo> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#isATributeTo> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#> .
+<https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#isATributeTo> <http://www.w3.org/2000/01/rdf-schema#comment> "General property indicating that an entity (such as a character) was created or included in the work as a direct homage or tribute to a real person or another entity." .
+<https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#isATributeTo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#isATributeTo> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.cidoc-crm.org/cidoc-crm/E21_Person> .
+<https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#isATributeTo> <http://www.w3.org/2000/01/rdf-schema#domain> <http://comicmeta.org/cbo/Character> .

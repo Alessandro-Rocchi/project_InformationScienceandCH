@@ -1,0 +1,33 @@
+[
+  {
+    "@id": "https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#appearanceInspiredBy",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "Specifies that the physical appearance and visual traits of a fictional character were modeled after a real person or another entity."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://comicmeta.org/cbo/Character"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://www.cidoc-crm.org/cidoc-crm/E21_Person"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#isInspiredBy"
+      }
+    ]
+  }
+]

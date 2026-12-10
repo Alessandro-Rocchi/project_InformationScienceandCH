@@ -1,0 +1,4 @@
+<http://schema.org/creator> <http://www.w3.org/2000/01/rdf-schema#domain> <http://dbpedia.org/ontology/FictionalCharacter> .
+<http://schema.org/creator> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.cidoc-crm.org/cidoc-crm/E21_Person> .
+<http://schema.org/creator> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://schema.org/> .
+<http://schema.org/creator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .

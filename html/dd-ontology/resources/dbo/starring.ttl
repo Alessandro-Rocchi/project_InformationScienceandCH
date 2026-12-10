@@ -1,0 +1,10 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dbo:starring a owl:ObjectProperty ;
+    rdfs:domain dbo:Film ;
+    rdfs:isDefinedBy dbo: ;
+    rdfs:range crm:E21_Person .
+

@@ -31,6 +31,16 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Build LODE 2.0 ontology documentation
+        run: |
+          pip install --no-cache-dir oc-lode
+          rm -rf html/dd-ontology
+          lode build --file ontology/DDOntology.ttl --read-as owl --out html/dd-ontology --lang en
+          python -c "from pathlib import Path; p = Path('html/dd-ontology/index.html'); s = p.read_text(encoding='utf-8'); target = '<title>Dylan Dog Ontology</title>'; icon = '<link href=../../favicon/favicon-32x32.png rel=icon sizes=32x32 type=image/png>'; p.write_text(s.replace(target, target + icon, 1), encoding='utf-8') if icon not in s else None"
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact

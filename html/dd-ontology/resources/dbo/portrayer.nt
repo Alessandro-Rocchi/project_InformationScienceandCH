@@ -1,0 +1,4 @@
+<http://dbpedia.org/ontology/portrayer> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://dbpedia.org/ontology/> .
+<http://dbpedia.org/ontology/portrayer> <http://www.w3.org/2000/01/rdf-schema#domain> <http://dbpedia.org/ontology/FictionalCharacter> .
+<http://dbpedia.org/ontology/portrayer> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.cidoc-crm.org/cidoc-crm/E21_Person> .
+<http://dbpedia.org/ontology/portrayer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .

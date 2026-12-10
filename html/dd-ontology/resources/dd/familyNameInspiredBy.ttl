@@ -1,0 +1,13 @@
+@prefix cbo: <http://comicmeta.org/cbo/> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dd: <https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dd:familyNameInspiredBy a owl:ObjectProperty ;
+    rdfs:comment "Specifies that the family name (or surname) of a fictional character was chosen as a citation or tribute to the name of another person or entity." ;
+    rdfs:domain cbo:Character ;
+    rdfs:isDefinedBy dd: ;
+    rdfs:range crm:E21_Person ;
+    rdfs:subPropertyOf dd:isInspiredBy .
+

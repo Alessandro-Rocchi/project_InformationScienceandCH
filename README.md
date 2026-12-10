@@ -18,7 +18,7 @@ The project covers the end-to-end transformation from unstructured encyclopedic 
    Annotated domain entities (real and fictional people, places, organizations, bibliographic works) reconciled against authority files (**VIAF, OPAC SBN, GeoNames, Wikidata**).
 2. **Conceptual Modeling & Custom OWL Ontology (`ontology/DDOntology.ttl`)**  
    Theoretical and Graffoo/yED conceptual models (`yED_files/`, `images/`) formalized into an OWL 2 ontology (via Protégé / OWL API and validated with Pellet), reusing **CIDOC-CRM, FRBRoo, Comic Book Ontology (`cbo`), PROV-O, Schema.org, Dublin Core Terms, FOAF,** and **DBpedia Ontology**.
-   - Generated ontology documentation (LODE): `html/Dylan Dog Ontology.html`
+   - Generated ontology documentation (LODE): `html/dd-ontology/index.html`
 3. **Transformation & Linked Data Generation (`python_scripts/`, `xslt/`)**  
    - **Python (`lxml`, `rdflib`)**: transforms the TEI-XML source into an HTML view (`html/dylanDog_py.html`) and an RDF/Turtle dataset (`rdf_dataset/dataset_dylandog.ttl`).
    - **XSLT 1.0**: renders the annotated text and dynamically populates the entities table in the browser (`script/script.js`, `xslt/dd_entities_XSLT.xslt`).
@@ -38,7 +38,7 @@ The project covers the end-to-end transformation from unstructured encyclopedic 
 - `html/` — Generated HTML artifacts, LODE ontology docs, and diagram viewer
 - `script/` & `style/` — Client-side JavaScript (`XSLTProcessor`) and custom CSS theme
 - `yED_files/` & `images/` — Theoretical/conceptual `.graphml` models and exported PNG diagrams
-- `data/` — Raw Wikipedia source text (`dylan dog_wikipedia.txt`)
+- `data/` — Raw Wikipedia source text (`dylan_dog_wikipedia.txt`)
 
 ---
 

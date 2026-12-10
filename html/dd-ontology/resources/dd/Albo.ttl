@@ -1,0 +1,10 @@
+@prefix cbo: <http://comicmeta.org/cbo/> .
+@prefix dd: <https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dd:Albo a owl:Class ;
+    rdfs:comment "Custom class representing the single issues ('albi') of the Dylan Dog comic series. It extends the cbo:Issue class from the Comic Book Ontology to capture the specific publishing features of this Italian comic domain." ;
+    rdfs:isDefinedBy dd: ;
+    rdfs:subClassOf cbo:Issue .
+

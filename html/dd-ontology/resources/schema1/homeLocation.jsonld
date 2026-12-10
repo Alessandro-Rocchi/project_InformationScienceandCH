@@ -1,0 +1,23 @@
+[
+  {
+    "@id": "http://schema.org/homeLocation",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://comicmeta.org/cbo/Character"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://schema.org/"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://comicmeta.org/cbo/Location"
+      }
+    ]
+  }
+]

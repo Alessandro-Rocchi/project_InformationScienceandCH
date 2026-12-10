@@ -1,0 +1,13 @@
+@prefix cbo: <http://comicmeta.org/cbo/> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dd: <https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dd:givenNameInspiredBy a owl:ObjectProperty ;
+    rdfs:comment "Specifies that the given name assigned to a character represents an authorial tribute or a direct derivation from another entity." ;
+    rdfs:domain cbo:Character ;
+    rdfs:isDefinedBy dd: ;
+    rdfs:range crm:E21_Person ;
+    rdfs:subPropertyOf dd:isInspiredBy .
+

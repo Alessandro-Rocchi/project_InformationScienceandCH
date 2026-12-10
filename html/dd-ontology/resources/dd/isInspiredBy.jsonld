@@ -1,0 +1,23 @@
+[
+  {
+    "@id": "https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#isInspiredBy",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "General property indicating a relationship of artistic, cultural, or conceptual inspiration. It is defined as a sub-property of prov:wasInfluencedBy to ensure the traceability of creative derivation."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "http://www.w3.org/ns/prov#wasInfluencedBy"
+      }
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+@prefix dd: <https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dd:isInspiredBy a owl:ObjectProperty ;
+    rdfs:comment "General property indicating a relationship of artistic, cultural, or conceptual inspiration. It is defined as a sub-property of prov:wasInfluencedBy to ensure the traceability of creative derivation." ;
+    rdfs:isDefinedBy dd: ;
+    rdfs:subPropertyOf prov:wasInfluencedBy .
+

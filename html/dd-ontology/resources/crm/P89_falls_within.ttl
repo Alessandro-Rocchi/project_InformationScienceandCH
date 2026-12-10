@@ -1,0 +1,10 @@
+@prefix cbo: <http://comicmeta.org/cbo/> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+crm:P89_falls_within a owl:ObjectProperty ;
+    rdfs:domain cbo:Location ;
+    rdfs:isDefinedBy crm: ;
+    rdfs:range cbo:Location .
+

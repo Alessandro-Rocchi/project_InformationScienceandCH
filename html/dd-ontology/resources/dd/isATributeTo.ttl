@@ -1,0 +1,13 @@
+@prefix cbo: <http://comicmeta.org/cbo/> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dd: <https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dd:isATributeTo a owl:ObjectProperty ;
+    rdfs:comment "General property indicating that an entity (such as a character) was created or included in the work as a direct homage or tribute to a real person or another entity." ;
+    rdfs:domain cbo:Character ;
+    rdfs:isDefinedBy dd: ;
+    rdfs:range crm:E21_Person ;
+    rdfs:subPropertyOf owl:topObjectProperty .
+

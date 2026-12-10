@@ -1,0 +1,10 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix frbroo: <http://iflastandards.info/ns/fr/frbr/frbroo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+crm:P14_carried_out_by a owl:ObjectProperty ;
+    rdfs:domain frbroo:F28_Expression_Creation ;
+    rdfs:isDefinedBy crm: ;
+    rdfs:range crm:E21_Person .
+

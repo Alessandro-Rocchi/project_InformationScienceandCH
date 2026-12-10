@@ -1,0 +1,4 @@
+<https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#Albo> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#> .
+<https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#Albo> <http://www.w3.org/2000/01/rdf-schema#comment> "Custom class representing the single issues ('albi') of the Dylan Dog comic series. It extends the cbo:Issue class from the Comic Book Ontology to capture the specific publishing features of this Italian comic domain." .
+<https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#Albo> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://comicmeta.org/cbo/Issue> .
+<https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#Albo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .

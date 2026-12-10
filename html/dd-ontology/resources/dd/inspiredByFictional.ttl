@@ -1,0 +1,12 @@
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix dd: <https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dd:inspiredByFictional a owl:ObjectProperty ;
+    rdfs:comment "Specifies that the fictional character was created inspired by another fictional character." ;
+    rdfs:domain dbo:FictionalCharacter ;
+    rdfs:isDefinedBy dd: ;
+    rdfs:range dbo:FictionalCharacter ;
+    rdfs:subPropertyOf dd:isInspiredBy .
+

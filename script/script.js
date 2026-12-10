@@ -1,6 +1,5 @@
-
 async function init() {
-    transformXML()
+    await transformXML();
 }
 
 document.querySelectorAll('pre code').forEach((blocco) => {

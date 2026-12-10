@@ -1,0 +1,33 @@
+[
+  {
+    "@id": "https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#inspiredByFictional",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#comment": [
+      {
+        "@value": "Specifies that the fictional character was created inspired by another fictional character."
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://dbpedia.org/ontology/FictionalCharacter"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://dbpedia.org/ontology/FictionalCharacter"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#subPropertyOf": [
+      {
+        "@id": "https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#isInspiredBy"
+      }
+    ]
+  }
+]

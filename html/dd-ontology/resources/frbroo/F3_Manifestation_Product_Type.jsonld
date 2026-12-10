@@ -1,0 +1,13 @@
+[
+  {
+    "@id": "http://iflastandards.info/ns/fr/frbr/frbroo/F3_Manifestation_Product_Type",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#Class"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://iflastandards.info/ns/fr/frbr/frbroo/"
+      }
+    ]
+  }
+]

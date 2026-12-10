@@ -1,0 +1,23 @@
+[
+  {
+    "@id": "http://www.cidoc-crm.org/cidoc-crm/P89_falls_within",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://comicmeta.org/cbo/Location"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://www.cidoc-crm.org/cidoc-crm/"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://comicmeta.org/cbo/Location"
+      }
+    ]
+  }
+]

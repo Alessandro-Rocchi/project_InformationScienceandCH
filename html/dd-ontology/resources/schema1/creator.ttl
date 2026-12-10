@@ -1,0 +1,11 @@
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema1: <http://schema.org/> .
+
+schema1:creator a owl:ObjectProperty ;
+    rdfs:domain dbo:FictionalCharacter ;
+    rdfs:isDefinedBy schema1: ;
+    rdfs:range crm:E21_Person .
+

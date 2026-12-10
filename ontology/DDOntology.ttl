@@ -14,7 +14,7 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @base <https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#> .
 
-<https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology.ttl#> rdf:type owl:Ontology ;
+<https://alessandro-rocchi.github.io/project_InformationScienceandCH/ontology/DDOntology#> rdf:type owl:Ontology ;
                                                                                                 rdfs:comment "This ontology was created for the exam of Information Science and Cultural Heritage." ,
                                                                                                              "created by: Alessandro Rocchi" ;
                                                                                                 rdfs:label "Dylan Dog Ontology"@en .
@@ -154,21 +154,21 @@ schema:character rdf:type owl:ObjectProperty ;
 schema:contentLocation rdf:type owl:ObjectProperty ;
                        rdfs:domain schema:CreativeWork ;
                        rdfs:range cbo:Location ;
-                       rdfs:isDefinedBy schema:character .
+                       rdfs:isDefinedBy schema: .
 
 
 ###  http://schema.org/creator
 schema:creator rdf:type owl:ObjectProperty ;
                rdfs:domain dbo:FictionalCharacter ;
                rdfs:range crm:E21_Person ;
-               rdfs:isDefinedBy schema:character .
+               rdfs:isDefinedBy schema: .
 
 
 ###  http://schema.org/homeLocation
 schema:homeLocation rdf:type owl:ObjectProperty ;
                     rdfs:domain cbo:Character ;
                     rdfs:range cbo:Location ;
-                    rdfs:isDefinedBy schema:character .
+                    rdfs:isDefinedBy schema: .
 
 
 ###  http://www.cidoc-crm.org/cidoc-crm/P14_carried_out_by
@@ -272,19 +272,22 @@ foaf:knows rdf:type owl:ObjectProperty ;
 ###  http://comicmeta.org/cbo/issueNumber
 cbo:issueNumber rdf:type owl:DatatypeProperty ;
                 rdfs:domain :Albo ;
-                rdfs:range rdfs:Literal .
+                rdfs:range rdfs:Literal ;
+                rdfs:isDefinedBy cbo: .
 
 
 ###  http://purl.org/dc/terms/date
 dcterms:date rdf:type owl:DatatypeProperty ;
              rdfs:domain schema:CreativeWork ;
-             rdfs:range rdfs:Literal .
+             rdfs:range rdfs:Literal ;
+             rdfs:isDefinedBy dcterms: .
 
 
 ###  http://purl.org/dc/terms/title
 dcterms:title rdf:type owl:DatatypeProperty ;
               rdfs:domain schema:CreativeWork ;
-              rdfs:range rdfs:Literal .
+              rdfs:range rdfs:Literal ;
+              rdfs:isDefinedBy dcterms: .
 
 
 #################################################################
@@ -337,7 +340,7 @@ frbroo:F28_Expression_Creation rdf:type owl:Class ;
 
 ###  http://iflastandards.info/ns/fr/frbr/frbroo/F2_Expression
 frbroo:F2_Expression rdf:type owl:Class ;
-                     rdfs:isDefinedBy "http://iflastandards.info/ns/fr/frbr/frbroo/" .
+                     rdfs:isDefinedBy frbroo: .
 
 
 ###  http://iflastandards.info/ns/fr/frbr/frbroo/F30_Publication_Event

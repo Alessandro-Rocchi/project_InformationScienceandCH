@@ -1,0 +1,23 @@
+[
+  {
+    "@id": "http://iflastandards.info/ns/fr/frbr/frbroo/R3_is_realised_in",
+    "@type": [
+      "http://www.w3.org/2002/07/owl#ObjectProperty"
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#domain": [
+      {
+        "@id": "http://iflastandards.info/ns/fr/frbr/frbroo/F1_Work"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#isDefinedBy": [
+      {
+        "@id": "http://iflastandards.info/ns/fr/frbr/frbroo/"
+      }
+    ],
+    "http://www.w3.org/2000/01/rdf-schema#range": [
+      {
+        "@id": "http://iflastandards.info/ns/fr/frbr/frbroo/F2_Expression"
+      }
+    ]
+  }
+]
